@@ -1,0 +1,19 @@
+Subject: Your QR Feedback System is ready
+
+Hello,
+
+Your QR Feedback System is ready.
+
+Please find attached:
+1. QR feedback card as PDF
+2. QR code as PNG
+3. Your feedback page link
+
+You can print the PDF and place it near the checkout, on tables, or anywhere customers can easily scan it.
+
+How it works:
+- Happy customers are guided to leave a Google review.
+- Unhappy customers can send feedback privately before posting a public bad review.
+- Private feedback is sent directly to you in Telegram.
+
+Best regards

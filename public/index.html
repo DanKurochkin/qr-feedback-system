@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="top-section">
+        <img id="logo" class="logo hidden" alt="Business logo" />
+        <div id="badge" class="badge">Quick feedback</div>
+      </div>
+
+      <h1 id="title">How was your experience today?</h1>
+      <p id="subtitle" class="subtitle">Your feedback helps us improve.</p>
+
+      <form id="feedback-form">
+        <input type="hidden" id="client-id" name="clientId" />
+        <input type="hidden" id="rating" name="rating" />
+
+        <div id="rating-section" class="field">
+          <label id="rating-label">Choose a rating</label>
+          <div class="stars" aria-label="Rating from 1 to 5">
+            <button type="button" class="star" data-rating="1">★</button>
+            <button type="button" class="star" data-rating="2">★</button>
+            <button type="button" class="star" data-rating="3">★</button>
+            <button type="button" class="star" data-rating="4">★</button>
+            <button type="button" class="star" data-rating="5">★</button>
+          </div>
+          <p id="rating-helper" class="rating-helper"></p>
+        </div>
+
+        <div id="positive-panel" class="panel hidden">
+          <div class="panel-icon">🎉</div>
+          <h2 id="positive-title">Thank you!</h2>
+          <p id="positive-text">Would you like to support us with a Google review?</p>
+          <a id="google-review-button" class="review-button" href="#" target="_blank" rel="noopener">
+            Leave a Google Review
+          </a>
+          <button id="no-thanks-button" class="secondary-button" type="button">No thanks</button>
+        </div>
+
+        <div id="negative-panel" class="hidden">
+          <div class="notice">
+            <strong id="negative-title">We are sorry.</strong>
+            <span id="negative-text">Please tell us what happened.</span>
+          </div>
+
+          <div class="field">
+            <label id="category-label" for="category">Category</label>
+            <select id="category" name="category">
+              <option value="service">Service</option>
+              <option value="quality">Product quality</option>
+              <option value="cleanliness">Cleanliness</option>
+              <option value="waiting">Waiting time</option>
+              <option value="price">Price</option>
+              <option value="staff">Staff behaviour</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label id="issue-label">Quick reason</label>
+            <div class="chips">
+              <button type="button" class="chip" data-issue="Long waiting time">Long waiting time</button>
+              <button type="button" class="chip" data-issue="Rude staff">Rude staff</button>
+              <button type="button" class="chip" data-issue="Dirty area">Dirty area</button>
+              <button type="button" class="chip" data-issue="Wrong order">Wrong order</button>
+              <button type="button" class="chip" data-issue="Bad product quality">Bad product quality</button>
+              <button type="button" class="chip" data-issue="Other">Other</button>
+            </div>
+            <input type="hidden" id="issue" name="issue" />
+          </div>
+
+          <div class="field">
+            <label id="message-label" for="message">What happened?</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your feedback here..."></textarea>
+          </div>
+
+          <div class="two-columns">
+            <div class="field">
+              <label for="name"><span id="name-label">Name</span> <span id="name-optional" class="optional">optional</span></label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </div>
+
+            <div class="field">
+              <label for="contact"><span id="contact-label">Contact</span> <span id="contact-optional" class="optional">optional</span></label>
+              <input id="contact" name="contact" type="text" placeholder="Phone or email" />
+            </div>
+          </div>
+
+          <button id="submit-button" class="submit-button" type="submit">Send privately to manager</button>
+        </div>
+
+        <p id="status-message" class="status-message"></p>
+      </form>
+
+      <p id="footer" class="footer">Private feedback system for better service.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

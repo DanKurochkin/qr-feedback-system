@@ -1,0 +1,80 @@
+{
+  "demo-cafe": {
+    "active": true,
+    "businessName": "Demo Café",
+    "language": "en",
+    "timezone": "Europe/Zagreb",
+    "telegramChatIdEnv": "DEMO_CAFE_CHAT_ID",
+    "googleReviewUrl": "https://www.google.com/search?q=demo+cafe+google+reviews",
+    "positiveThreshold": 4,
+    "brandColor": "#111827",
+    "accentColor": "#6366f1",
+    "logoUrl": "",
+    "qrCard": {
+      "headline": "How was your experience?",
+      "subheadline": "Scan the QR code and tell us directly.",
+      "smallText": "Good feedback helps us. Criticism goes privately to the manager.",
+      "bottomText": "Takes less than 30 seconds."
+    },
+    "texts": {
+      "badge": "Quick feedback",
+      "title": "How was your experience at Demo Café?",
+      "subtitle": "Your feedback helps us improve.",
+      "ratingLabel": "Choose a rating",
+      "positiveTitle": "Thank you!",
+      "positiveText": "Would you like to support us with a Google review?",
+      "positiveButton": "Leave a Google Review",
+      "negativeTitle": "We are sorry.",
+      "negativeText": "Please tell us what happened. Your message goes privately to the manager.",
+      "categoryLabel": "Category",
+      "issueLabel": "Quick reason",
+      "messageLabel": "What happened?",
+      "messagePlaceholder": "Write your feedback here...",
+      "nameLabel": "Name",
+      "contactLabel": "Contact",
+      "optional": "optional",
+      "submitButton": "Send privately to manager",
+      "successPrivate": "Thank you. Your feedback was sent privately to the manager.",
+      "footer": "Private feedback system for better service."
+    }
+  },
+  "dunkin-wurzburg": {
+    "active": true,
+    "businessName": "Dunkin Würzburg",
+    "language": "de",
+    "timezone": "Europe/Berlin",
+    "telegramChatIdEnv": "DUNKIN_WURZBURG_CHAT_ID",
+    "googleReviewUrl": "https://www.google.com/search?q=Dunkin+W%C3%BCrzburg+Google+Bewertung",
+    "positiveThreshold": 4,
+    "brandColor": "#ec4899",
+    "accentColor": "#f97316",
+    "logoUrl": "",
+    "qrCard": {
+      "headline": "Wie war Ihre Erfahrung?",
+      "subheadline": "Scannen Sie den QR-Code und geben Sie uns Feedback.",
+      "smallText": "Gutes Feedback hilft uns. Kritik geht privat an die Leitung.",
+      "bottomText": "Dauert weniger als 30 Sekunden."
+    },
+    "texts": {
+      "badge": "Schnelles Feedback",
+      "title": "Wie war Ihre Erfahrung bei Dunkin Würzburg?",
+      "subtitle": "Ihr Feedback hilft uns, unseren Service zu verbessern.",
+      "ratingLabel": "Bewertung auswählen",
+      "positiveTitle": "Vielen Dank!",
+      "positiveText": "Möchten Sie uns mit einer Google-Bewertung unterstützen?",
+      "positiveButton": "Google-Bewertung schreiben",
+      "negativeTitle": "Das tut uns leid.",
+      "negativeText": "Bitte teilen Sie uns mit, was passiert ist. Ihre Nachricht geht privat an die Leitung.",
+      "categoryLabel": "Kategorie",
+      "issueLabel": "Schneller Grund",
+      "messageLabel": "Was ist passiert?",
+      "messagePlaceholder": "Schreiben Sie Ihr Feedback hier...",
+      "nameLabel": "Name",
+      "contactLabel": "Kontakt",
+      "optional": "optional",
+      "submitButton": "Privat an die Leitung senden",
+      "successPrivate": "Vielen Dank. Ihr Feedback wurde privat an die Leitung gesendet.",
+      "footer": "Privates Feedback-System für besseren Service."
+    }
+  }
+}

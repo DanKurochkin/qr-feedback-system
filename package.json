@@ -1,0 +1,24 @@
+{
+  "name": "qr-feedback-system-v2-1",
+  "version": "2.1.0",
+  "description": "Customisable QR feedback system with Google review redirect, Telegram alerts, and QR/PDF generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "generate:qr": "node admin-tools/generate-qr.js",
+    "generate:all": "node admin-tools/generate-all-qr.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "node-fetch": "^3.3.2",
+    "pdfkit": "^0.15.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "type": "module"
+}
